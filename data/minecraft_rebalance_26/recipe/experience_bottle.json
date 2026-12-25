@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "minecraft:glass_bottle",
+    "X": "minecraft:lapis_lazuli"
+  },
+  "pattern": [
+    " X",
+    "X#X",
+    "XXX"
+  ],
+  "result": {
+    "id": "minecraft:experience_bottle"
+  }
+}
