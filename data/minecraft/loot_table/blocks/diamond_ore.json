@@ -1,0 +1,112 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_ore"
+        }
+      ],
+      "rolls": 1,
+      "condition": "minecraft:tool/can_silk_touch"
+    },
+    {
+        "entries": [
+            {
+                "type": "minecraft:item",
+                "name": "minecraft:diamond",
+                "modifier": [
+                    {
+                        "type": "minecraft:explosion_decay"
+                    }
+                ],
+                "weight": 1
+            },
+            {
+                "type": "minecraft:item",
+                "name": "minecraft:light_blue_dye",
+                "modifier": [
+                    {
+                        "type": "minecraft:set_name",
+                        "name": "Diamond Powder"
+                    },
+                    {
+                        "type": "minecraft:set_lore",
+                        "lore": [
+                            {
+                                "color": "dark_gray",
+                                "text": "Pretty useless..."
+                            }
+                        ],
+                        "mode": "replace_all"
+                    }
+                ],
+                "weight": 3
+            }
+        ],
+        "rolls": 3,
+        "condition": {
+            "type": "minecraft:inverted",
+            "term": "minecraft:tool/can_silk_touch"
+        }
+    },
+    {
+        "entries": [
+            {
+                "type": "minecraft:item",
+                "name": "minecraft:diamond",
+                "modifier": [
+                    {
+                        "type": "minecraft:explosion_decay"
+                    }
+                ],
+                "weight": 1
+            },
+            {
+                "type": "minecraft:item",
+                "name": "minecraft:light_blue_dye",
+                "modifier": [
+                    {
+                        "type": "minecraft:set_name",
+                        "name": "Diamond Powder"
+                    },
+                    {
+                        "type": "minecraft:set_lore",
+                        "lore": [
+                            {
+                                "color": "dark_gray",
+                                "text": "Pretty useless..."
+                            }
+                        ],
+                        "mode": "replace_all"
+                    }
+                ],
+                "weight": 3
+            }
+        ],
+        "rolls": 1,
+        "condition": {
+            "type": "minecraft:all_of",
+            "terms": [
+                {
+                    "type": "minecraft:inverted",
+                    "term": "minecraft:tool/can_silk_touch"
+                },
+                {
+                    "type": "minecraft:random_chance",
+                    "chance": {
+                        "type": "minecraft:enchantment_level",
+                        "amount": {
+                            "type": "linear",
+                            "base": 0.4,
+                            "per_level_above_first": 0.3
+                        }
+                    }
+                }
+            ]
+        }
+    }
+  ],
+  "random_sequence": "minecraft:blocks/deepslate_diamond_ore"
+}
