@@ -13,6 +13,7 @@
     "minecraft:fortune",
     "minecraft:looting",
     "minecraft:mending",
-    "minecraft:wind_burst"
+    "minecraft:wind_burst",
+    "minecraft_rebalance_26:fleefooted"
   ]
 }
