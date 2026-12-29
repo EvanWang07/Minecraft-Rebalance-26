@@ -69,14 +69,21 @@
                 "modifier": [
                     {
                         "type": "minecraft:set_name",
-                        "name": "Diamond Powder"
+                        "name": [
+                            {
+                                "text": "Diamond Powder",
+                                "italic": false,
+                                "color": "white"
+                            }
+                        ]
                     },
                     {
                         "type": "minecraft:set_lore",
                         "lore": [
                             {
-                                "color": "dark_gray",
-                                "text": "Pretty useless..."
+                                "text": "Pretty useless...",
+                                "italic": true,
+                                "color": "dark_gray"
                             }
                         ],
                         "mode": "replace_all"

@@ -1,0 +1,71 @@
+{
+  "gives": {
+    "id": "minecraft:iron_boots"
+  },
+  "given_item_modifier": [
+    {
+        "type": "minecraft:set_attributes",
+        "modifiers": [
+            {
+                "attribute": "minecraft:movement_speed",
+                "amount": -0.3,
+                "operation": "add_multiplied_base",
+                "slot": "feet",
+                "id": "minecraft_rebalance_26:equipment.bulky_trekkers"
+            },
+            {
+                "attribute": "minecraft:step_height",
+                "amount": 0.5,
+                "operation": "add_value",
+                "slot": "feet",
+                "id": "minecraft_rebalance_26:equipment.bulky_trekkers"
+            }
+        ],
+        "replace": false
+    },
+    {
+        "type": "minecraft:set_name",
+        "name": [
+            {
+                "text": "Bulky Trekkers",
+                "color": "yellow",
+                "italic": false
+            }
+        ]
+    }
+  ],
+  "max_uses": 1,
+  "reputation_discount": 0,
+  "wants": {
+    "count": 64,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:netherite_scrap",
+    "count": 1
+  },
+  "merchant_predicate": {
+    "type": "minecraft:any_of",
+    "terms": [
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:snow"
+                }
+            }
+        },
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:savanna"
+                }
+            }
+        }
+    ]
+  },
+  "xp": 100
+}

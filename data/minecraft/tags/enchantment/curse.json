@@ -5,6 +5,10 @@
     {
         "id": "minecraft_rebalance_26:fragile",
         "required": false
+    },
+    {
+      "id": "minecraft_rebalance_26:collectors_curse",
+      "required": false
     }
   ],
   "replace": true

@@ -1,0 +1,44 @@
+{
+  "gives": {
+    "id": "minecraft:netherite_leggings"
+  },
+  "given_item_modifier": {
+    "type": "minecraft:set_enchantments",
+    "enchantments": {
+        "minecraft_rebalance_26:collectors_curse": 1
+    }
+  },
+  "max_uses": 1,
+  "reputation_discount": 0,
+  "wants": {
+    "count": 64,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:netherite_leggings"
+  },
+  "merchant_predicate": {
+    "type": "minecraft:any_of",
+    "terms": [
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:jungle"
+                }
+            }
+        },
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:swamp"
+                }
+            }
+        }
+    ]
+  },
+  "xp": 100
+}

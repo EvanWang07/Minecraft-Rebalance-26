@@ -2,9 +2,11 @@
   "values": [
     "#minecraft:non_treasure",
     {
-        "id": "#minecraft:curse",
+        "id": "minecraft_rebalance_26:fragile",
         "required": false
-    }
+    },
+    "minecraft:binding_curse",
+    "minecraft:vanishing_curse"
   ],
   "replace": true
 }

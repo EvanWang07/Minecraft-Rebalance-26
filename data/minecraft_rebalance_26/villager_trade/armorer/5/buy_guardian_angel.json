@@ -1,0 +1,93 @@
+{
+  "gives": {
+    "id": "minecraft:shield"
+  },
+  "given_item_modifier": [
+    {
+        "type": "minecraft:set_components",
+        "components": {
+            "minecraft:death_protection": {
+                "death_effects": [
+                    {
+                        "type": "minecraft:apply_effects",
+                        "effects": [
+                            {
+                                "id": "minecraft:regeneration",
+                                "amplifier": 1,
+                                "duration": 900
+                            },
+                            {
+                                "id": "minecraft:absorption",
+                                "amplifier": 1,
+                                "duration": 100
+                            },
+                            {
+                                "id": "minecraft:fire_resistance",
+                                "duration": 800
+                            }
+                        ]
+                    }
+                ]
+            },
+            "minecraft:custom_data": {
+                "guardian_angel_totem": true
+            }
+        }
+    },
+    {
+        "type": "minecraft:set_name",
+        "name": [
+            {
+                "text": "Guardian Angel",
+                "color": "yellow",
+                "italic": false
+            }
+        ]
+    },
+    {
+        "type": "minecraft:set_lore",
+        "lore": [
+            {
+                "text": "A shield that protects its user from a fatal blow!",
+                "color": "dark_gray",
+                "italic": true
+            }
+        ],
+        "mode": "replace_all"
+    }
+  ],
+  "max_uses": 1,
+  "reputation_discount": 0,
+  "wants": {
+    "count": 64,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:totem_of_undying",
+    "count": 1
+  },
+  "merchant_predicate": {
+    "type": "minecraft:any_of",
+    "terms": [
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:taiga"
+                }
+            }
+        },
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:desert"
+                }
+            }
+        }
+    ]
+  },
+  "xp": 100
+}

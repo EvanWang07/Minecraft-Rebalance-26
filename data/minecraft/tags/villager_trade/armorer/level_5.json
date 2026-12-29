@@ -1,0 +1,15 @@
+{
+  "values": [
+    "minecraft_rebalance_26:armorer/5/buy_bruiser_helmet",
+    "minecraft_rebalance_26:armorer/5/buy_bulky_trekkers",
+    "minecraft_rebalance_26:armorer/5/buy_cursed_chestplate",
+    "minecraft_rebalance_26:armorer/5/buy_guardian_angel",
+    "minecraft_rebalance_26:armorer/5/buy_unmeltable_gilding",
+    "minecraft_rebalance_26:armorer/5/buy_collector_boots",
+    "minecraft_rebalance_26:armorer/5/buy_collector_leggings",
+    "minecraft_rebalance_26:armorer/5/buy_collector_chestplate",
+    "minecraft_rebalance_26:armorer/5/buy_collector_helmet",
+    "minecraft_rebalance_26:armorer/5/sell_scrap"
+  ],
+  "replace": true
+}

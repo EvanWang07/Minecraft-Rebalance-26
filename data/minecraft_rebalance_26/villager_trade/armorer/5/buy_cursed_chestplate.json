@@ -1,0 +1,64 @@
+{
+  "gives": {
+    "id": "minecraft:netherite_chestplate"
+  },
+  "given_item_modifier": [
+    {
+        "type": "minecraft:set_enchantments",
+        "enchantments": {
+            "thorns": 4
+        },
+        "add": true
+    },
+    {
+        "type": "minecraft:enchant_randomly",
+        "options": [
+            "minecraft:vanishing_curse",
+            "minecraft_rebalance_26:fragile"
+        ]
+    },
+    {
+        "type": "minecraft:set_name",
+        "name": [
+            {
+                "text": "Cursed Chestplate",
+                "italic": false,
+                "color": "yellow"
+            }
+        ]
+    }
+  ],
+  "max_uses": 1,
+  "reputation_discount": 0,
+  "wants": {
+    "count": 64,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:diamond_chestplate"
+  },
+  "merchant_predicate": {
+    "type": "minecraft:any_of",
+    "terms": [
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:taiga"
+                }
+            }
+        },
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:savanna"
+                }
+            }
+        }
+    ]
+  },
+  "xp": 100
+}

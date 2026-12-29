@@ -34,6 +34,12 @@
     {
         "id": "minecraft_rebalance_26:magic_protection",
         "required": false
+    },
+    "minecraft:binding_curse",
+    "minecraft:vanishing_curse",
+    {
+      "id": "minecraft_rebalance_26:fragile",
+      "required": false
     }
   ],
   "replace": true

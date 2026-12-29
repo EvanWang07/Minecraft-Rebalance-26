@@ -1,0 +1,64 @@
+{
+  "gives": {
+    "id": "minecraft:golden_leggings"
+  },
+  "given_item_modifier": [
+    {
+        "type": "minecraft:set_enchantments",
+        "enchantments": {
+            "minecraft:fire_protection": 5
+        }
+    }, 
+    {
+        "type": "minecraft:set_components",
+        "components": {
+            "minecraft:damage_resistant": {
+                "types": "#minecraft:is_fire"
+            }
+        }
+    },
+    {
+        "type": "minecraft:set_name",
+        "name": [
+            {
+                "text": "Unmeltable Gilding",
+                "color": "yellow",
+                "italic": false
+            }
+        ]
+    }
+  ],
+  "max_uses": 1,
+  "reputation_discount": 0,
+  "wants": {
+    "count": 64,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:gold_block"
+  },
+  "merchant_predicate": {
+    "type": "minecraft:any_of",
+    "terms": [
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:plains"
+                }
+            }
+        },
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:desert"
+                }
+            }
+        }
+    ]
+  },
+  "xp": 100
+}

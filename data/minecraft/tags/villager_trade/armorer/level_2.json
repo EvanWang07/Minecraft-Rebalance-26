@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft_rebalance_26:armorer/2/buy_copper_horse_armor",
+    "minecraft_rebalance_26:armorer/2/buy_copper_nautilus_armor",
+    "minecraft_rebalance_26:armorer/2/sell_copper_ingot",
+    "minecraft_rebalance_26:armorer/2/sell_iron_ingot"
+  ],
+  "replace": true
+}

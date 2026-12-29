@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft_rebalance_26:armorer/4/upgrade_iron_boots",
+    "minecraft_rebalance_26:armorer/4/upgrade_iron_leggings",
+    "minecraft_rebalance_26:armorer/4/upgrade_iron_chestplate",
+    "minecraft_rebalance_26:armorer/4/upgrade_iron_helmet",
+    "minecraft_rebalance_26:armorer/4/sell_diamond"
+  ],
+  "replace": true
+}

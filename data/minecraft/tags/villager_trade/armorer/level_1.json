@@ -1,0 +1,11 @@
+{
+  "values": [
+    "minecraft_rebalance_26:armorer/1/buy_copper_boots",
+    "minecraft_rebalance_26:armorer/1/buy_copper_leggings",
+    "minecraft_rebalance_26:armorer/1/buy_copper_chestplate",
+    "minecraft_rebalance_26:armorer/1/buy_copper_helmet",
+    "minecraft_rebalance_26:armorer/1/buy_shield",
+    "minecraft_rebalance_26:armorer/1/sell_coal"
+  ],
+  "replace": true
+}
