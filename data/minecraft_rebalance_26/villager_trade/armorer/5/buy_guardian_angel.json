@@ -28,9 +28,6 @@
                         ]
                     }
                 ]
-            },
-            "minecraft:custom_data": {
-                "guardian_angel_totem": true
             }
         }
     },

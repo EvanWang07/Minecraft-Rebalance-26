@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft_rebalance_26:toolsmith/4/buy_bell",
+    "minecraft_rebalance_26:toolsmith/4/upgrade_iron_axe",
+    "minecraft_rebalance_26:toolsmith/4/upgrade_iron_pickaxe",
+    "minecraft_rebalance_26:toolsmith/4/sell_diamond"
+  ],
+  "replace": true
+}

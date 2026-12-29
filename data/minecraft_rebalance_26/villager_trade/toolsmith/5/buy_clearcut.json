@@ -1,0 +1,57 @@
+{
+  "gives": {
+    "id": "minecraft:golden_axe"
+  },
+  "given_item_modifier": [
+    {
+        "type": "minecraft:set_components",
+        "components": {
+            "minecraft:unbreakable": {}
+        }
+    },
+    {
+        "type": "minecraft:set_name",
+        "name": [
+            {
+                "text": "Clearcut",
+                "color": "yellow",
+                "italic": false
+            }
+        ]
+    }
+  ],
+  "max_uses": 1,
+  "reputation_discount": 0,
+  "wants": {
+    "count": 64,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:netherite_ingot",
+    "count": 1
+  },
+  "merchant_predicate": {
+    "type": "minecraft:any_of",
+    "terms": [
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:taiga"
+                }
+            }
+        },
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:savanna"
+                }
+            }
+        }
+    ]
+  },
+  "xp": 100
+}

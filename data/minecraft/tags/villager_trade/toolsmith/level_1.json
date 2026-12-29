@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft_rebalance_26:toolsmith/1/buy_copper_axe",
+    "minecraft_rebalance_26:toolsmith/1/buy_copper_hoe",
+    "minecraft_rebalance_26:toolsmith/1/buy_copper_pickaxe",
+    "minecraft_rebalance_26:toolsmith/1/buy_copper_shovel",
+    "minecraft_rebalance_26:toolsmith/1/sell_coal"
+  ],
+  "replace": true
+}

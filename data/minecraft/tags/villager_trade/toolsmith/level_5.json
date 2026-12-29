@@ -1,0 +1,16 @@
+{
+  "values": [
+    "minecraft_rebalance_26:toolsmith/5/buy_clearcut",
+    "minecraft_rebalance_26:toolsmith/5/buy_cursed_pickaxe",
+    "minecraft_rebalance_26:toolsmith/5/buy_earths_bane",
+    "minecraft_rebalance_26:toolsmith/5/buy_large_shovel",
+    "minecraft_rebalance_26:toolsmith/5/buy_the_hearth",
+    "minecraft_rebalance_26:toolsmith/5/buy_collector_axe",
+    "minecraft_rebalance_26:toolsmith/5/buy_collector_flint_and_steel",
+    "minecraft_rebalance_26:toolsmith/5/buy_collector_hoe",
+    "minecraft_rebalance_26:toolsmith/5/buy_collector_pickaxe",
+    "minecraft_rebalance_26:toolsmith/5/buy_collector_shovel",
+    "minecraft_rebalance_26:toolsmith/5/sell_scrap"
+  ],
+  "replace": true
+}

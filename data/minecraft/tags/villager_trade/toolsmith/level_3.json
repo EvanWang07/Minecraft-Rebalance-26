@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft_rebalance_26:toolsmith/3/upgrade_iron_hoe",
+    "minecraft_rebalance_26:toolsmith/3/upgrade_iron_shovel",
+    "minecraft_rebalance_26:toolsmith/3/sell_iron_ingot",
+    "minecraft_rebalance_26:toolsmith/3/sell_gold_ingot"  
+  ],
+  "replace": true
+}

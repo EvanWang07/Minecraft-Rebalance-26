@@ -1,0 +1,15 @@
+{
+  "gives": {
+    "id": "minecraft:diamond_hoe"
+  },
+  "max_uses": 1,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 6,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:iron_hoe"
+  },
+  "xp": 20
+}

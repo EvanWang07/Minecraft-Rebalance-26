@@ -1,0 +1,57 @@
+{
+  "gives": {
+    "id": "minecraft:iron_shovel"
+  },
+  "given_item_modifier": [
+    {
+        "type": "minecraft:set_enchantments",
+        "enchantments": {
+            "minecraft:knockback": 3
+        },
+        "add": true
+    },
+    {
+        "type": "minecraft:set_name",
+        "name": [
+            {
+                "text": "Large Shovel",
+                "italic": false,
+                "color": "yellow"
+            }
+        ]
+    }
+  ],
+  "max_uses": 1,
+  "reputation_discount": 0,
+  "wants": {
+    "count": 64,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:iron_shovel"
+  },
+  "merchant_predicate": {
+    "type": "minecraft:any_of",
+    "terms": [
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:snow"
+                }
+            }
+        },
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:desert"
+                }
+            }
+        }
+    ]
+  },
+  "xp": 100
+}

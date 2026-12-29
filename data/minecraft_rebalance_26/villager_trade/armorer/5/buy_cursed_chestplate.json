@@ -6,16 +6,11 @@
     {
         "type": "minecraft:set_enchantments",
         "enchantments": {
-            "thorns": 4
+            "minecraft:thorns": 4,
+            "minecraft:vanishing_curse": 1,
+            "minecraft_rebalance_26:fragile": 1
         },
         "add": true
-    },
-    {
-        "type": "minecraft:enchant_randomly",
-        "options": [
-            "minecraft:vanishing_curse",
-            "minecraft_rebalance_26:fragile"
-        ]
     },
     {
         "type": "minecraft:set_name",

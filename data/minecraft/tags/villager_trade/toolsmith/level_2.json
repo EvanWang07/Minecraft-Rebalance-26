@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft_rebalance_26:toolsmith/2/buy_flint_and_steel",
+    "minecraft_rebalance_26:toolsmith/2/upgrade_copper_axe",
+    "minecraft_rebalance_26:toolsmith/2/upgrade_copper_pickaxe",
+    "minecraft_rebalance_26:toolsmith/2/sell_copper_ingot",
+    "minecraft_rebalance_26:toolsmith/2/sell_flint"
+  ],
+  "replace": true
+}

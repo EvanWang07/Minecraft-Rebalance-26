@@ -1,0 +1,70 @@
+{
+  "gives": {
+    "id": "minecraft:netherite_pickaxe"
+  },
+  "given_item_modifier": [
+    {
+        "type": "minecraft:set_attributes",
+        "modifiers": [
+            {
+                "attribute": "minecraft:block_interaction_range",
+                "amount": -0.25,
+                "operation": "add_multiplied_base",
+                "slot": "mainhand",
+                "id": "minecraft_rebalance_26:mainhand.cursed_pickaxe"
+            }
+        ],
+        "replace": false
+    },
+    {
+        "type": "minecraft:set_enchantments",
+        "enchantments": {
+            "minecraft:vanishing_curse": 1
+        }
+    },
+    {
+        "type": "minecraft:set_name",
+        "name": [
+            {
+                "text": "Cursed Pickaxe",
+                "color": "yellow",
+                "italic": false
+            }
+        ]
+    }
+  ],
+  "max_uses": 1,
+  "reputation_discount": 0,
+  "wants": {
+    "count": 64,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:diamond_pickaxe",
+    "count": 1
+  },
+  "merchant_predicate": {
+    "type": "minecraft:any_of",
+    "terms": [
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:snow"
+                }
+            }
+        },
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:savanna"
+                }
+            }
+        }
+    ]
+  },
+  "xp": 100
+}
