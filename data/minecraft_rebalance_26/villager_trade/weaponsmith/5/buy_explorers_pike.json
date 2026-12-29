@@ -1,0 +1,58 @@
+{
+  "gives": {
+    "id": "minecraft:iron_spear"
+  },
+  "given_item_modifier": [
+    {
+        "type": "minecraft:set_enchantments",
+        "enchantments": {
+            "minecraft:lunge": 4,
+            "minecraft_rebalance_26:fragile": 1
+        },
+        "add": true
+    },
+    {
+        "type": "minecraft:set_name",
+        "name": [
+            {
+                "text": "Explorer's Pike",
+                "italic": false,
+                "color": "yellow"
+            }
+        ]
+    }
+  ],
+  "max_uses": 1,
+  "reputation_discount": 0,
+  "wants": {
+    "count": 64,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:diamond_spear"
+  },
+  "merchant_predicate": {
+    "type": "minecraft:any_of",
+    "terms": [
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:snow"
+                }
+            }
+        },
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:savanna"
+                }
+            }
+        }
+    ]
+  },
+  "xp": 100
+}

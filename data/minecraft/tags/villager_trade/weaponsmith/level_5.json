@@ -1,0 +1,17 @@
+{
+  "values": [
+    "minecraft_rebalance_26:weaponsmith/5/buy_blade_shield",
+    "minecraft_rebalance_26:weaponsmith/5/buy_explorers_pike",
+    "minecraft_rebalance_26:weaponsmith/5/buy_indomitable",
+    "minecraft_rebalance_26:weaponsmith/5/buy_midas_touch",
+    "minecraft_rebalance_26:weaponsmith/5/buy_reapers_scythe",
+    "minecraft_rebalance_26:weaponsmith/5/buy_collector_axe",
+    "minecraft_rebalance_26:weaponsmith/5/buy_collector_mace",
+    "minecraft_rebalance_26:weaponsmith/5/buy_collector_spear",
+    "minecraft_rebalance_26:weaponsmith/5/buy_collector_sword",
+    "minecraft_rebalance_26:weaponsmith/5/buy_collector_trident",
+    "minecraft_rebalance_26:toolsmith/5/buy_collector_shovel",
+    "minecraft_rebalance_26:toolsmith/5/sell_scrap"
+  ],
+  "replace": true
+}

@@ -1,0 +1,64 @@
+{
+  "gives": {
+    "id": "minecraft:netherite_axe"
+  },
+  "given_item_modifier": [
+    {
+        "type": "minecraft:set_attributes",
+        "modifiers": [
+            {
+                "attribute": "minecraft:knockback_resistance",
+                "amount": 0.1,
+                "operation": "add_value",
+                "slot": "mainhand",
+                "id": "minecraft_rebalance_26:mainhand.indomitable"
+            }
+        ],
+        "replace": false
+    },
+    {
+        "type": "minecraft:set_name",
+        "name": [
+            {
+                "text": "Indomitable",
+                "color": "yellow",
+                "italic": false
+            }
+        ]
+    }
+  ],
+  "max_uses": 1,
+  "reputation_discount": 0,
+  "wants": {
+    "count": 64,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:netherite_axe",
+    "count": 1
+  },
+  "merchant_predicate": {
+    "type": "minecraft:any_of",
+    "terms": [
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:taiga"
+                }
+            }
+        },
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:plains"
+                }
+            }
+        }
+    ]
+  },
+  "xp": 100
+}

@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft_rebalance_26:weaponsmith/3/upgrade_iron_axe",
+    "minecraft_rebalance_26:weaponsmith/3/upgrade_iron_spear",
+    "minecraft_rebalance_26:weaponsmith/3/upgrade_iron_sword",
+    "minecraft_rebalance_26:weaponsmith/3/sell_iron_ingot",
+    "minecraft_rebalance_26:weaponsmith/3/sell_gold_ingot"  
+  ],
+  "replace": true
+}

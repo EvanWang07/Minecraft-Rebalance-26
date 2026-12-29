@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft_rebalance_26:weaponsmith/2/upgrade_copper_axe",
+    "minecraft_rebalance_26:weaponsmith/2/upgrade_copper_spear",
+    "minecraft_rebalance_26:weaponsmith/2/upgrade_copper_sword",
+    "minecraft_rebalance_26:weaponsmith/2/sell_copper_ingot",
+    "minecraft_rebalance_26:weaponsmith/2/sell_flint"
+  ],
+  "replace": true
+}

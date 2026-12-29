@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft_rebalance_26:weaponsmith/4/enchant_diamond_axe",
+    "minecraft_rebalance_26:weaponsmith/4/enchant_diamond_spear",
+    "minecraft_rebalance_26:weaponsmith/4/enchant_diamond_sword",
+    "minecraft_rebalance_26:weaponsmith/4/sell_diamond"
+  ],
+  "replace": true
+}

@@ -7,7 +7,7 @@
     "levels": {
         "type": "minecraft:uniform",
         "min": 5,
-        "max": 10
+        "max": 15
     }
   },
   "max_uses": 2,

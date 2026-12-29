@@ -6,8 +6,8 @@
     "type": "minecraft:enchant_with_levels",
     "levels": {
         "type": "minecraft:uniform",
-        "min": 10,
-        "max": 20
+        "min": 15,
+        "max": 25
     }
   },
   "max_uses": 1,
@@ -15,8 +15,8 @@
   "wants": {
     "count": {
         "type": "minecraft:uniform",
-        "min": 24,
-        "max": 32
+        "min": 32,
+        "max": 36
     },
     "id": "minecraft:emerald"
   },

@@ -1,0 +1,71 @@
+{
+  "gives": {
+    "id": "minecraft:shield"
+  },
+  "given_item_modifier": [
+    {
+        "type": "minecraft:set_attributes",
+        "modifiers": [
+            {
+                "attribute": "minecraft:attack_damage",
+                "amount": 10,
+                "operation": "add_value",
+                "slot": "mainhand",
+                "id": "minecraft_rebalance_26:mainhand.blade_shield"
+            },
+            {
+                "attribute": "minecraft:attack_speed",
+                "amount": 0.8,
+                "operation": "add_value",
+                "slot": "mainhand",
+                "id": "minecraft_rebalance_26:mainhand.blade_shield"
+            }
+        ],
+        "replace": true
+    },
+    {
+        "type": "minecraft:set_name",
+        "name": [
+            {
+                "text": "Blade Shield",
+                "color": "yellow",
+                "italic": false
+            }
+        ]
+    }
+  ],
+  "max_uses": 1,
+  "reputation_discount": 0,
+  "wants": {
+    "count": 64,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:netherite_scrap",
+    "count": 1
+  },
+  "merchant_predicate": {
+    "type": "minecraft:any_of",
+    "terms": [
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:taiga"
+                }
+            }
+        },
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:savanna"
+                }
+            }
+        }
+    ]
+  },
+  "xp": 100
+}

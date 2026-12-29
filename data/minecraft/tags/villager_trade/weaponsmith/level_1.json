@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft_rebalance_26:weaponsmith/1/buy_copper_axe",
+    "minecraft_rebalance_26:weaponsmith/1/buy_copper_spear",
+    "minecraft_rebalance_26:weaponsmith/1/buy_copper_sword",
+    "minecraft_rebalance_26:weaponsmith/1/sell_coal"
+  ],
+  "replace": true
+}
