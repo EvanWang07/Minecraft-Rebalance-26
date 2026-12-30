@@ -8,14 +8,14 @@
         "modifiers": [
             {
                 "attribute": "minecraft:attack_damage",
-                "amount": 10,
+                "amount": 9,
                 "operation": "add_value",
                 "slot": "mainhand",
                 "id": "minecraft_rebalance_26:mainhand.blade_shield"
             },
             {
                 "attribute": "minecraft:attack_speed",
-                "amount": 0.8,
+                "amount": -3.2,
                 "operation": "add_value",
                 "slot": "mainhand",
                 "id": "minecraft_rebalance_26:mainhand.blade_shield"

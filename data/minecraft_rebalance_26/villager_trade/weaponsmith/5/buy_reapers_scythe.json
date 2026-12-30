@@ -8,14 +8,14 @@
         "modifiers": [
             {
                 "attribute": "minecraft:attack_damage",
-                "amount": 18,
+                "amount": 17,
                 "operation": "add_value",
                 "slot": "mainhand",
                 "id": "minecraft_rebalance_26:mainhand.reaper_scythe"
             },
             {
                 "attribute": "minecraft:attack_speed",
-                "amount": 0.6,
+                "amount": -3.4,
                 "operation": "add_value",
                 "slot": "mainhand",
                 "id": "minecraft_rebalance_26:mainhand.reaper_scythe"

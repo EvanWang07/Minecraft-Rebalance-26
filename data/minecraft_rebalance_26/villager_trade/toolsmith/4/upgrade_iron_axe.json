@@ -1,6 +1,6 @@
 {
   "gives": {
-    "id": "minecraft:iron_axe"
+    "id": "minecraft:diamond_axe"
   },
   "given_item_modifier": {
     "type": "minecraft:enchant_with_levels",

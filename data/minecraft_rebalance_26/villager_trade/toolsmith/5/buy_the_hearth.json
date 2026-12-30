@@ -4,10 +4,20 @@
   },
   "given_item_modifier": [
     {
-        "type": "minecraft:set_enchantments",
-        "enchantments": {
-            "minecraft:fire_protection": 3
-        }
+        "type": "minecraft:set_attributes",
+        "modifiers": [
+            {
+                "attribute": "minecraft:burning_time",
+                "amount": -0.75,
+                "operation": "add_multiplied_base",
+                "slot": [
+                    "offhand", 
+                    "mainhand"
+                ],
+                "id": "minecraft_rebalance_26:equipment.the_hearth"
+            }
+        ],
+        "replace": true
     }, 
     {
         "type": "minecraft:set_components",

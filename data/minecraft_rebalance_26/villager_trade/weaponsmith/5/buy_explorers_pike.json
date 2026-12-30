@@ -12,6 +12,18 @@
         "add": true
     },
     {
+        "type": "minecraft:set_attributes",
+        "modifiers": [
+            {
+                "attribute": "minecraft:movement_speed",
+                "amount": 0.1,
+                "operation": "add_multiplied_base",
+                "slot": "mainhand",
+                "id": "minecraft_rebalance_26:mainhand.explorers_pike"
+            }
+        ]
+    },
+    {
         "type": "minecraft:set_name",
         "name": [
             {
