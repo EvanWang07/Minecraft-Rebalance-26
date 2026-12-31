@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft_rebalance_26:librarian/3/enchant_book",
+    "minecraft_rebalance_26:librarian/3/sell_glow_ink_sac",
+    "minecraft_rebalance_26:librarian/3/sell_ink_sac"  
+  ],
+  "replace": true
+}

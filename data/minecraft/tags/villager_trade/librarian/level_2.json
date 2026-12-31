@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft_rebalance_26:librarian/2/buy_lantern",
+    "minecraft_rebalance_26:librarian/2/enchant_book",
+    "minecraft_rebalance_26:librarian/2/sell_book"
+  ],
+  "replace": true
+}

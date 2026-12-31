@@ -137,8 +137,9 @@
           "type": "minecraft:item",
           "name": "minecraft:fishing_rod",
           "modifier": {
-            "type": "enchant_with_levels",
-            "levels": 30
+            "type": "minecraft:enchant_with_levels",
+            "levels": 30,
+            "options": "#minecraft_rebalance_26:non_exotic"
           },
           "weight": 15
         },
@@ -146,8 +147,13 @@
           "type": "minecraft:item",
           "name": "minecraft:book",
           "modifier": {
-            "type": "enchant_with_levels",
-            "levels": 20
+            "type": "minecraft:enchant_with_levels",
+            "levels": {
+              "type": "minecraft:uniform",
+              "min": 20,
+              "max": 30
+            },
+            "options": "#minecraft_rebalance_26:non_exotic"
           },
           "weight": 15
         },
@@ -155,8 +161,9 @@
           "type": "minecraft:item",
           "name": "minecraft:book",
           "modifier": {
-            "type": "enchant_with_levels",
-            "levels": 30
+            "type": "minecraft:enchant_with_levels",
+            "levels": 30,
+            "options": "#minecraft_rebalance_26:non_exotic"
           },
           "weight": 10
         },

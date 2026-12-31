@@ -1,0 +1,16 @@
+{
+    "values": [
+        "#minecraft:non_treasure",
+        "minecraft:mending",
+        "minecraft:riptide",
+        "minecraft:looting",
+        "minecraft:fortune",
+        "minecraft:frost_walker",
+        "minecraft:binding_curse",
+        "minecraft:vanishing_curse",
+        {
+            "id": "minecraft_rebalance_26:fragile",
+            "required": false
+        }
+    ]
+}

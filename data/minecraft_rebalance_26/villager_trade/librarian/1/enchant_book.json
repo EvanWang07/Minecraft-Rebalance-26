@@ -1,0 +1,29 @@
+{
+  "gives": {
+    "id": "minecraft:book"
+  },
+  "given_item_modifier": {
+    "type": "minecraft:enchant_with_levels",
+    "levels": {
+        "type": "minecraft:uniform",
+        "min": 10,
+        "max": 20
+    },
+    "options": "#minecraft:tradeable"
+  },
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": {
+        "type": "minecraft:uniform",
+        "min": 10,
+        "max": 15
+    }
+  },
+  "additional_wants": {
+    "id": "minecraft:book",
+    "count": 1
+  },
+  "reputation_discount": 0.1,
+  "max_uses": 5,
+  "xp": 10
+}

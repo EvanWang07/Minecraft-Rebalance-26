@@ -15,5 +15,6 @@
     "minecraft:mending",
     "minecraft:wind_burst",
     "minecraft_rebalance_26:fleefooted"
-  ]
+  ],
+  "replace": true
 }

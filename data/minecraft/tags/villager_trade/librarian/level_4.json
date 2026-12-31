@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft_rebalance_26:librarian/4/buy_book_and_quill",
+    "minecraft_rebalance_26:librarian/4/buy_clock",
+    "minecraft_rebalance_26:librarian/4/enchant_book_a",
+    "minecraft_rebalance_26:librarian/4/enchant_book_b"
+  ],
+  "replace": true
+}

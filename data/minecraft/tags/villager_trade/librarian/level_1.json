@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft_rebalance_26:librarian/1/buy_book",
+    "minecraft_rebalance_26:librarian/1/buy_bookshelf",
+    "minecraft_rebalance_26:librarian/1/enchant_book",
+    "minecraft_rebalance_26:librarian/1/sell_paper"
+  ],
+  "replace": true
+}
