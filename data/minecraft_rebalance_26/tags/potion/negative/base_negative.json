@@ -1,0 +1,12 @@
+{
+  "values": [
+        "minecraft:harming",
+        "minecraft:infested",
+        "minecraft:oozing",
+        "minecraft:poison",
+        "minecraft:slowness",
+        "minecraft:weakness",
+        "minecraft:weaving",
+        "minecraft:wind_charged"
+    ]
+}

@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft_rebalance_26:cleric/1/buy_positive_potion",
+    "minecraft_rebalance_26:cleric/1/refuel_brewing_stand",
+    "minecraft_rebalance_26:cleric/1/sell_bones",
+    "minecraft_rebalance_26:cleric/1/sell_rotten_flesh"
+  ],
+  "replace": true
+}

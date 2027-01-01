@@ -1,0 +1,77 @@
+{
+  "gives": {
+    "id": "minecraft:splash_potion",
+    "count": 1
+  },
+  "given_item_modifier": [
+    {
+        "type": "minecraft:set_components",
+        "components": {
+            "minecraft:potion_contents": {
+                "custom_effects": [
+                    {
+                        "id": "minecraft:blindness",
+                        "amplifier": 0,
+                        "duration": 200
+                    },
+                    {
+                        "id": "minecraft:darkness",
+                        "amplifier": 1,
+                        "duration": 1200
+                    },
+                    {
+                        "id": "minecraft:wither",
+                        "amplifier": 1,
+                        "duration": 1200
+                    }
+                ],
+                "custom_color": 16756224
+            }
+        }
+    },
+    {
+        "type": "minecraft:set_name",
+        "name": [
+            {
+                "text": "Bottled Darkness",
+                "italic": false,
+                "color": "yellow"
+            }
+        ]
+    }
+  ],
+  "max_uses": 1,
+  "reputation_discount": 0,
+  "wants": {
+    "count": 16,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:sculk",
+    "count": 1
+  },
+  "merchant_predicate": {
+    "type": "minecraft:any_of",
+    "terms": [
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:snow"
+                }
+            }
+        },
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:savanna"
+                }
+            }
+        }
+    ]
+  },
+  "xp": 25
+}

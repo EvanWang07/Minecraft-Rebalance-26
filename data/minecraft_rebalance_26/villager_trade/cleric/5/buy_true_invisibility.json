@@ -1,0 +1,74 @@
+{
+  "gives": {
+    "id": "minecraft:potion",
+    "count": 1
+  },
+  "given_item_modifier": [
+    {
+        "type": "minecraft:set_components",
+        "components": {
+            "minecraft:potion_contents": {
+                "custom_effects": [
+                    {
+                        "id": "minecraft:invisibility",
+                        "amplifier": 0,
+                        "duration": 6000,
+                        "show_particles": false
+                    },
+                    {
+                        "id": "minecraft:speed",
+                        "amplifier": 2,
+                        "duration": 6000,
+                        "show_particles": false
+                    }
+                ],
+                "custom_color": 10395294
+            }
+        }
+    },
+    {
+        "type": "minecraft:set_name",
+        "name": [
+            {
+                "text": "True Invisibility",
+                "italic": false,
+                "color": "yellow"
+            }
+        ]
+    }
+  ],
+  "max_uses": 1,
+  "reputation_discount": 0,
+  "wants": {
+    "count": 16,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:amethyst_block",
+    "count": 1
+  },
+  "merchant_predicate": {
+    "type": "minecraft:any_of",
+    "terms": [
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:taiga"
+                }
+            }
+        },
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:savanna"
+                }
+            }
+        }
+    ]
+  },
+  "xp": 25
+}

@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft_rebalance_26:cleric/4/buy_ender_pearl",
+    "minecraft_rebalance_26:cleric/4/buy_negative_splash_potion",
+    "minecraft_rebalance_26:cleric/4/buy_positive_potion",
+    "minecraft_rebalance_26:cleric/4/sell_lapis"
+  ],
+  "replace": true
+}

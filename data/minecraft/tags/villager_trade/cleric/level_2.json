@@ -1,0 +1,9 @@
+{
+  "values": [
+    "minecraft_rebalance_26:cleric/2/buy_glowstone_dust",
+    "minecraft_rebalance_26:cleric/2/buy_redstone",
+    "minecraft_rebalance_26:cleric/2/sell_gunpowder",
+    "minecraft_rebalance_26:cleric/2/sell_spider_eyes"
+  ],
+  "replace": true
+}

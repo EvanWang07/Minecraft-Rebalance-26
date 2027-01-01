@@ -1,0 +1,8 @@
+{
+  "values": [
+    "minecraft_rebalance_26:cleric/3/buy_nether_wart",
+    "minecraft_rebalance_26:cleric/3/sell_gold_ingot",
+    "minecraft_rebalance_26:cleric/3/sell_rabbit_foot"  
+  ],
+  "replace": true
+}

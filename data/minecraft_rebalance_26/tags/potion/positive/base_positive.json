@@ -1,0 +1,14 @@
+{
+  "values": [
+        "minecraft:fire_resistance",
+        "minecraft:healing",
+        "minecraft:invisibility",
+        "minecraft:leaping",
+        "minecraft:night_vision",
+        "minecraft:regeneration",
+        "minecraft:strength",
+        "minecraft:slow_falling",
+        "minecraft:swiftness",
+        "minecraft:water_breathing"
+    ]
+}

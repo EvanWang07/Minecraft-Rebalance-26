@@ -1,0 +1,14 @@
+{
+  "values": [
+    "minecraft_rebalance_26:cleric/5/buy_experience_bottle",
+    "minecraft_rebalance_26:cleric/5/buy_cosmic_blessing",
+    "minecraft_rebalance_26:cleric/5/buy_heros_brew",
+    "minecraft_rebalance_26:cleric/5/buy_blizzard_bomb",
+    "minecraft_rebalance_26:cleric/5/buy_bottled_darkness",
+    "minecraft_rebalance_26:cleric/5/buy_extract_of_the_sea",
+    "minecraft_rebalance_26:cleric/5/buy_golden_ichor",
+    "minecraft_rebalance_26:cleric/5/buy_true_invisibility",
+    "minecraft_rebalance_26:cleric/5/buy_death"
+  ],
+  "replace": true
+}

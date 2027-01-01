@@ -1,0 +1,64 @@
+{
+  "gives": {
+    "id": "minecraft:potion",
+    "count": 1
+  },
+  "given_item_modifier": [
+    {
+        "type": "minecraft:set_components",
+        "components": {
+            "minecraft:potion_contents": {
+                "custom_effects": [
+                    {
+                        "id": "minecraft:health_boost",
+                        "amplifier": 1,
+                        "duration": 6000
+                    },
+                    {
+                        "id": "minecraft:regeneration",
+                        "amplifier": 0,
+                        "duration": 6000
+                    },
+                    {
+                        "id": "minecraft:resistance",
+                        "amplifier": 0,
+                        "duration": 6000
+                    },
+                    {
+                        "id": "minecraft:strength",
+                        "amplifier": 0,
+                        "duration": 6000
+                    },
+                    {
+                        "id": "minecraft:speed",
+                        "amplifier": 0,
+                        "duration": 6000
+                    }
+                ],
+                "custom_color": 5767168
+            }
+        }
+    },
+    {
+        "type": "minecraft:set_name",
+        "name": [
+            {
+                "text": "Hero's Brew",
+                "italic": false,
+                "color": "yellow"
+            }
+        ]
+    }
+  ],
+  "max_uses": 1,
+  "reputation_discount": 0,
+  "wants": {
+    "count": 16,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:diamond_block",
+    "count": 1
+  },
+  "xp": 25
+}

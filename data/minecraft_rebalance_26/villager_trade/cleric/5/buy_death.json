@@ -1,0 +1,84 @@
+{
+  "gives": {
+    "id": "minecraft:potion",
+    "count": 1
+  },
+  "given_item_modifier": [
+    {
+        "type": "minecraft:set_components",
+        "components": {
+            "minecraft:potion_contents": {
+                "custom_effects": [
+                    {
+                        "id": "minecraft:blindness",
+                        "amplifier": 0,
+                        "duration": 72000
+                    },
+                    {
+                        "id": "minecraft:darkness",
+                        "amplifier": 1,
+                        "duration": 72000
+                    },
+                    {
+                        "id": "minecraft:wither",
+                        "amplifier": 4,
+                        "duration": 72000
+                    }
+                ],
+                "custom_color": 0
+            }
+        }
+    },
+    {
+        "type": "minecraft:set_enchantments",
+        "enchantments": {
+            "minecraft_rebalance_26:collectors_curse": 1
+        },
+        "add": true
+    },
+    {
+        "type": "minecraft:set_name",
+        "name": [
+            {
+                "text": "Death",
+                "italic": false,
+                "color": "yellow"
+            }
+        ]
+    }
+  ],
+  "max_uses": 1,
+  "reputation_discount": 0,
+  "wants": {
+    "count": 64,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:wither_skeleton_skull",
+    "count": 1
+  },
+  "merchant_predicate": {
+    "type": "minecraft:any_of",
+    "terms": [
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:jungle"
+                }
+            }
+        },
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:swamp"
+                }
+            }
+        }
+    ]
+  },
+  "xp": 25
+}

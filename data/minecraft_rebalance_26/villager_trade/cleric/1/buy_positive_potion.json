@@ -1,0 +1,17 @@
+{
+  "gives": {
+    "id": "minecraft:potion",
+    "count": 1
+  },
+  "given_item_modifier": {
+    "type": "minecraft:set_random_potion",
+    "options": "#minecraft_rebalance_26:positive/base_positive"
+  },
+  "max_uses": 6,
+  "reputation_discount": 0,
+  "wants": {
+    "count": 1,
+    "id": "minecraft:emerald"
+  },
+  "xp": 5
+}

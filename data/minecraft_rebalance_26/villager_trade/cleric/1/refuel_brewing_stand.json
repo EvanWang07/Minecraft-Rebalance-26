@@ -1,0 +1,48 @@
+{
+  "gives": {
+    "id": "minecraft:brewing_stand"
+  },
+  "given_item_modifier": [
+    {
+        "type": "minecraft:set_components",
+        "components": {
+            "minecraft:block_entity_data": {
+                "id": "minecraft:brewing_stand",
+                "Fuel": 10
+            }
+        }
+    },
+    {
+        "type": "minecraft:set_name",
+        "name": [
+            {
+                "text": "Partially-Fueled Brewing Stand",
+                "italic": false,
+                "color": "white"
+            }
+        ]
+    },
+    {
+        "type": "minecraft:set_lore",
+        "lore": [
+            {
+                "text": "Has enough fuel for 10 uses",
+                "italic": true,
+                "color": "dark_gray"
+            }
+        ],
+        "mode": "replace_all"
+    }
+  ],
+  "max_uses": 8,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 4,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:brewing_stand",
+    "count": 1
+  },
+  "xp": 10
+}

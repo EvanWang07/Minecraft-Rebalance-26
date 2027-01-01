@@ -1,0 +1,72 @@
+{
+  "gives": {
+    "id": "minecraft:potion",
+    "count": 1
+  },
+  "given_item_modifier": [
+    {
+        "type": "minecraft:set_components",
+        "components": {
+            "minecraft:potion_contents": {
+                "custom_effects": [
+                    {
+                        "id": "minecraft:conduit_power",
+                        "amplifier": 0,
+                        "duration": 36000
+                    },
+                    {
+                        "id": "minecraft:dolphins_grace",
+                        "amplifier": 0,
+                        "duration": 36000
+                    }
+                ],
+                "custom_color": 15615
+            }
+        }
+    },
+    {
+        "type": "minecraft:set_name",
+        "name": [
+            {
+                "text": "Extract of the Sea",
+                "italic": false,
+                "color": "yellow"
+            }
+        ]
+    }
+  ],
+  "max_uses": 1,
+  "reputation_discount": 0,
+  "wants": {
+    "count": 16,
+    "id": "minecraft:emerald"
+  },
+  "additional_wants": {
+    "id": "minecraft:heart_of_the_sea",
+    "count": 1
+  },
+  "merchant_predicate": {
+    "type": "minecraft:any_of",
+    "terms": [
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:taiga"
+                }
+            }
+        },
+        {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+                "minecraft:components": {
+                    "minecraft:villager/variant": "minecraft:desert"
+                }
+            }
+        }
+    ]
+  },
+  "xp": 25
+}
